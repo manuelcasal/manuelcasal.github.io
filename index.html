@@ -6,84 +6,152 @@
 <title>Manuel Casal Guisande, Universidade de Vigo</title>
 <meta name="description" content="Página personal de Manuel Casal Guisande, Profesor en la Universidade de Vigo.">
 <link rel="icon" href="icono.svg" type="image/svg+xml">
-<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="estilo.css?v=2">
 </head>
 <body>
 
-<div class="dibujo">
-  <a href="arbol.svg" title="Ver la lámina a tamaño completo"><img src="arbol.svg" width="798" height="1129" alt="Lámina técnica del árbol bronquial, con la tráquea y los bronquios principales acotados"></a>
-</div>
-
-<main>
-
-  <!-- PRESENTACIÓN -->
-  <header>
+<!-- CABECERA -->
+<header class="cabecera">
+  <nav aria-label="Secciones">
+    <a href="#investigacion">Investigación</a>
+    <a href="#publicaciones">Publicaciones</a>
+    <a href="#tesis">Tesis</a>
+    <a href="#docencia">Docencia</a>
+    <a href="#formacion">Formación</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+  <div class="presenta">
     <img class="foto" src="foto.jpg" width="600" height="600" alt="Retrato de Manuel Casal Guisande">
     <div>
       <h1>Manuel Casal Guisande</h1>
       <p class="cargo">Profesor Ayudante Doctor, Universidade de Vigo</p>
+      <p>Soy Profesor Ayudante Doctor en el área de Expresión Gráfica en la Ingeniería de la Universidade de Vigo (UVigo). Mi actividad investigadora se centra en el diseño y desarrollo de modelos y sistemas inteligentes de apoyo a la toma de decisiones aplicados a la ingeniería, con especial énfasis en el ámbito de la salud.</p>
+      <ul class="enlaces">
+        <li><a href="mailto:manuel.casal.guisande@uvigo.gal">Correo</a></li>
+        <li><a href="https://scholar.google.com/citations?user=cX9xi7UAAAAJ">Google Scholar</a></li>
+        <li><a href="https://orcid.org/0000-0003-1494-8145">ORCID</a></li>
+        <li><a href="https://portalcientifico.uvigo.gal/investigadores/2295641/detalle">Portal científico</a></li>
+      </ul>
     </div>
-  </header>
-  <ul class="enlaces">
-    <li><a href="mailto:manuel.casal.guisande@uvigo.gal">Correo</a></li>
-    <li><a href="https://scholar.google.com/citations?user=cX9xi7UAAAAJ">Google Scholar</a></li>
-    <li><a href="https://orcid.org/0000-0003-1494-8145">ORCID</a></li>
-    <li><a href="https://portalcientifico.uvigo.gal/investigadores/2295641/detalle">Portal científico</a></li>
-  </ul>
-  <p>Soy Profesor Ayudante Doctor en el área de Expresión Gráfica en la Ingeniería de la Universidade de Vigo (UVigo). Mi actividad investigadora se centra en el diseño y desarrollo de modelos y sistemas inteligentes de apoyo a la toma de decisiones aplicados a la ingeniería, con especial énfasis en el ámbito de la salud.</p>
+  </div>
+</header>
+
+<main>
 
   <!-- INVESTIGACIÓN -->
-  <h2>Investigación</h2>
-  <p>Diseño sistemas inteligentes que ayudan a tomar decisiones cuando la información es incompleta o incierta. Para ello combino el conocimiento de los expertos con modelos de aprendizaje automático que aprenden de los datos.</p>
-  <p>Hoy aplico esta línea sobre todo a la medicina respiratoria, junto al grupo NeumoVigo I+i del Instituto de Investigación Sanitaria Galicia Sur. Trabajamos en problemas concretos: a qué pacientes con sospecha de apnea del sueño conviene estudiar antes, quién tiene más riesgo de reingresar por EPOC o qué perfiles de pacientes hay en el déficit de alfa-1 antitripsina.</p>
-  <p>Soy investigador principal, junto a la neumóloga María Luisa Torres Durán, de DIOSA, un proyecto financiado por el Instituto de Salud Carlos III (2025-2027) para desarrollar y validar un sistema inteligente que apoye el diagnóstico y el tratamiento de la apnea obstructiva del sueño.</p>
-  <img class="charla" src="charla.jpg" width="835" height="349" alt="Manuel Casal Guisande en el atril durante una presentación sobre el tratamiento con CPAP">
+  <section id="investigacion">
+    <h2>Investigación</h2>
+    <div>
+      <p>Diseño sistemas inteligentes que ayudan a tomar decisiones cuando la información es incompleta o incierta. Para ello combino el conocimiento de los expertos con modelos de aprendizaje automático que aprenden de los datos.</p>
+      <p>Hoy aplico esta línea sobre todo a la medicina respiratoria, junto al grupo NeumoVigo I+i del Instituto de Investigación Sanitaria Galicia Sur. Trabajamos en problemas concretos: a qué pacientes con sospecha de apnea del sueño conviene estudiar antes, quién tiene más riesgo de reingresar por EPOC o qué perfiles de pacientes hay en el déficit de alfa-1 antitripsina.</p>
+      <p>Soy investigador principal, junto a la neumóloga María Luisa Torres Durán, de DIOSA, un proyecto financiado por el Instituto de Salud Carlos III (2025-2027) para desarrollar y validar un sistema inteligente que apoye el diagnóstico y el tratamiento de la apnea obstructiva del sueño.</p>
+      <img class="charla" src="charla.jpg" width="835" height="349" alt="Manuel Casal Guisande en el atril durante una presentación sobre el tratamiento con CPAP">
+    </div>
+  </section>
 
-  <!-- PUBLICACIONES -->
-  <h2>Publicaciones seleccionadas</h2>
-  <p>Mi producción científica comprende más de 50 artículos y más de 40 contribuciones en congresos nacionales e internacionales. Algunos ejemplos:</p>
-  <ul class="publicaciones">
-    <li><a href="https://doi.org/10.1080/17476348.2025.2567046">Application of artificial intelligence for the detection of obstructive sleep apnea based on clinical and demographic data: a systematic review</a><br><i>Expert Review of Respiratory Medicine</i>, 2026. Revisión sistemática sobre el uso de la inteligencia artificial para detectar la apnea del sueño a partir de datos clínicos y demográficos.</li>
-    <li><a href="https://doi.org/10.1111/jsr.70489">Development of a Digital Twin to Analyse Waiting Lists in a Sleep-Disordered Breathing Unit</a><br><i>Journal of Sleep Research</i>, 2026. Un gemelo digital de una unidad de sueño, para estudiar cómo reducir las esperas.</li>
-    <li><a href="https://doi.org/10.1038/s41533-025-00455-5">AI-driven clinical decision support for early diagnosis and treatment planning in patients with suspected sleep apnea using clinical and demographic data before sleep studies</a><br><i>npj Primary Care Respiratory Medicine</i>, 2025. Cinco perfiles de paciente con sospecha de apnea del sueño, a partir de los datos de 5385 personas.</li>
-    <li><a href="https://doi.org/10.1016/j.arbres.2024.10.010">Clinical and Social Characterization of Patients Hospitalized for COPD Exacerbation Using Machine Learning Tools</a><br><i>Archivos de Bronconeumología</i>, 2025. Cuatro perfiles clínicos y sociales de pacientes ingresados por EPOC, y su relación con los reingresos y la mortalidad.</li>
-    <li><a href="https://doi.org/10.1177/20552076241272632">Integrating tabular data through image conversion for enhanced diagnosis: A novel intelligent decision support system for stratifying obstructive sleep apnoea patients using convolutional neural networks</a><br><i>Digital Health</i>, 2024. Cómo convertir los datos de la historia clínica en imágenes para que una red neuronal estime la gravedad de la apnea.</li>
-  </ul>
-  <p><a href="https://orcid.org/0000-0003-1494-8145">Ver todas en ORCID</a></p>
+  <!-- PUBLICACIONES: de la más reciente a la más antigua -->
+  <section id="publicaciones">
+    <h2>Publicaciones seleccionadas</h2>
+    <div>
+      <p>Mi producción científica comprende más de 50 artículos y más de 40 contribuciones en congresos nacionales e internacionales. Algunos ejemplos:</p>
+      <ol class="lista">
+        <li>
+          <span class="anio">2026</span>
+          <div><a href="https://doi.org/10.1111/jsr.70489">Development of a Digital Twin to Analyse Waiting Lists in a Sleep-Disordered Breathing Unit</a>
+            <p><i>Journal of Sleep Research</i>. Un gemelo digital de una unidad de sueño, para estudiar cómo reducir las esperas.</p></div>
+        </li>
+        <li>
+          <span class="anio">2026</span>
+          <div><a href="https://doi.org/10.1080/17476348.2025.2567046">Application of artificial intelligence for the detection of obstructive sleep apnea based on clinical and demographic data: a systematic review</a>
+            <p><i>Expert Review of Respiratory Medicine</i>. Revisión sistemática sobre el uso de la inteligencia artificial para detectar la apnea del sueño a partir de datos clínicos y demográficos.</p></div>
+        </li>
+        <li>
+          <span class="anio">2025</span>
+          <div><a href="https://doi.org/10.1038/s41533-025-00455-5">AI-driven clinical decision support for early diagnosis and treatment planning in patients with suspected sleep apnea using clinical and demographic data before sleep studies</a>
+            <p><i>npj Primary Care Respiratory Medicine</i>. Cinco perfiles de paciente con sospecha de apnea del sueño, a partir de los datos de 5385 personas.</p></div>
+        </li>
+        <li>
+          <span class="anio">2025</span>
+          <div><a href="https://doi.org/10.1016/j.arbres.2024.10.010">Clinical and Social Characterization of Patients Hospitalized for COPD Exacerbation Using Machine Learning Tools</a>
+            <p><i>Archivos de Bronconeumología</i>. Cuatro perfiles clínicos y sociales de pacientes ingresados por EPOC, y su relación con los reingresos y la mortalidad.</p></div>
+        </li>
+        <li>
+          <span class="anio">2024</span>
+          <div><a href="https://doi.org/10.1177/20552076241272632">Integrating tabular data through image conversion for enhanced diagnosis: A novel intelligent decision support system for stratifying obstructive sleep apnoea patients using convolutional neural networks</a>
+            <p><i>Digital Health</i>. Cómo convertir los datos de la historia clínica en imágenes para que una red neuronal estime la gravedad de la apnea.</p></div>
+        </li>
+      </ol>
+      <p><a href="https://orcid.org/0000-0003-1494-8145">Ver todas en ORCID</a></p>
+    </div>
+  </section>
 
   <!-- TESIS DOCTORALES -->
-  <h2>Tesis doctorales dirigidas</h2>
-  <ul class="publicaciones">
-  <li><a href="https://hdl.handle.net/10347/47939">Síncope de causa no aclarada y apnea del sueño: prevalencia, caracterización clínica y evaluación de la variabilidad de la frecuencia cardíaca nocturna</a><br>María José Muñoz Martínez, Universidade de Santiago de Compostela, 2026. Codirigida con Bernardo Sopeña Pérez-Argüelles.</li>
-  </ul>
+  <section id="tesis">
+    <h2>Tesis doctorales dirigidas</h2>
+    <div>
+      <ol class="lista">
+        <li>
+          <span class="anio">2026</span>
+          <div><a href="https://hdl.handle.net/10347/47939">Síncope de causa no aclarada y apnea del sueño: prevalencia, caracterización clínica y evaluación de la variabilidad de la frecuencia cardíaca nocturna</a>
+            <p>María José Muñoz Martínez, Universidade de Santiago de Compostela. Codirigida con Bernardo Sopeña Pérez-Argüelles.</p></div>
+        </li>
+      </ol>
+    </div>
+  </section>
 
-  <!-- DOCENCIA -->
-  <h2>Docencia</h2>
-  <p>En el curso 2026/2027 imparto:</p>
-  <ul>
-    <li>Expresión gráfica, Grados en Ingeniería de la Escuela de Ingeniería Industrial de la UVigo </li>
-    <li>Ingeniería gráfica, Grado en Ingeniería Mecánica</li>
-    <li>Taller, Máster en Fabricación Aditiva</li>
-    <li>Diseño de productos y servicios inteligentes en el sector biomédico, Máster en Ingeniería Biomédica</li>
-    <li>Instalaciones e innovación industrial, Máster en Ingeniería Industrial</li>
-  </ul>
+  <!-- DOCENCIA: por orden alfabético -->
+  <section id="docencia">
+    <h2>Docencia</h2>
+    <div>
+      <p>En el curso 2026/2027 imparto:</p>
+      <ul class="materias">
+        <li><strong>Diseño de productos y servicios inteligentes en el sector biomédico</strong> <span>Máster en Ingeniería Biomédica</span></li>
+        <li><strong>Expresión gráfica</strong> <span>Grados en Ingeniería de la Escuela de Ingeniería Industrial de la UVigo</span></li>
+        <li><strong>Ingeniería gráfica</strong> <span>Grado en Ingeniería Mecánica</span></li>
+        <li><strong>Instalaciones e innovación industrial</strong> <span>Máster en Ingeniería Industrial</span></li>
+        <li><strong>Taller</strong> <span>Máster en Fabricación Aditiva</span></li>
+      </ul>
+    </div>
+  </section>
 
   <!-- FORMACIÓN -->
-  <h2>Formación</h2>
-  <ul>
-    <li>Doctor por la Universidade de Vigo (2023), sobresaliente cum laude con mención internacional y Premio Extraordinario de Doctorado. <a href="https://www.investigo.biblioteca.uvigo.es/xmlui/handle/11093/5219">Mi tesis</a> abordó el desarrollo de sistemas inteligentes basados en enfoques simbólicos y estadísticos.</li>
-    <li>Máster Universitario en Ingeniería Biomédica, Universidad Internacional de Valencia (2026)</li>
-    <li>Máster Universitario en Ingeniería Industrial, Universidade de Vigo (2019)</li>
-    <li>Grado en Ingeniería Mecánica, Universidade de Vigo (2017), con Premio Extraordinario de Fin de Grado de la Universidade de Vigo y Premio Fin de Carrera de la Comunidad Autónoma de Galicia</li>
-  </ul>
-
-  <!-- CONTACTO -->
-  <h2>Contacto</h2>
-  <p><a href="mailto:manuel.casal.guisande@uvigo.gal">manuel.casal.guisande@uvigo.gal</a><br>
-  Departamento de Diseño en la Ingeniería, Escuela de Ingeniería Industrial, Universidade de Vigo<br>
-  <a href="https://www.uvigo.gal/es/universidad/administracion-personal/pdi/manuel-casal-guisande">Ficha en la web de la UVigo</a></p>
+  <section id="formacion">
+    <h2>Formación</h2>
+    <div>
+      <ol class="lista">
+        <li>
+          <span class="anio">2026</span>
+          <div><strong>Máster Universitario en Ingeniería Biomédica</strong>
+            <p>Universidad Internacional de Valencia</p></div>
+        </li>
+        <li>
+          <span class="anio">2023</span>
+          <div><strong>Doctor por la Universidade de Vigo</strong>
+            <p>Sobresaliente cum laude con mención internacional y Premio Extraordinario de Doctorado. <a href="https://www.investigo.biblioteca.uvigo.es/xmlui/handle/11093/5219">Mi tesis</a> abordó el desarrollo de sistemas inteligentes basados en enfoques simbólicos y estadísticos.</p></div>
+        </li>
+        <li>
+          <span class="anio">2019</span>
+          <div><strong>Máster Universitario en Ingeniería Industrial</strong>
+            <p>Universidade de Vigo</p></div>
+        </li>
+        <li>
+          <span class="anio">2017</span>
+          <div><strong>Grado en Ingeniería Mecánica</strong>
+            <p>Universidade de Vigo. Premio Extraordinario de Fin de Grado de la Universidade de Vigo y Premio Fin de Carrera de la Comunidad Autónoma de Galicia.</p></div>
+        </li>
+      </ol>
+    </div>
+  </section>
 
 </main>
+
+<!-- CONTACTO -->
+<footer id="contacto">
+  <h2>Contacto</h2>
+  <p><a class="correo" href="mailto:manuel.casal.guisande@uvigo.gal">manuel.casal.guisande@uvigo.gal</a></p>
+  <p>Departamento de Diseño en la Ingeniería, Escuela de Ingeniería Industrial, Universidade de Vigo<br>
+  <a href="https://www.uvigo.gal/es/universidad/administracion-personal/pdi/manuel-casal-guisande">Ficha en la web de la UVigo</a></p>
+</footer>
+
 </body>
 </html>
-
