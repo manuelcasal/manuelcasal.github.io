@@ -1,0 +1,36 @@
+@font-face{font-family:Barlow;font-weight:400;font-display:swap;src:url(fuentes/barlow-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Barlow;font-weight:600;font-display:swap;src:url(fuentes/barlow-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow Semi Condensed";font-weight:600;font-display:swap;src:url(fuentes/barlow-semi-condensed-latin-600-normal.woff2) format("woff2")}
+
+*{box-sizing:border-box}
+body{margin:0;color-scheme:light;background:#fff;color:#10241f;font:1.125rem/1.6 Barlow,Arial,sans-serif;display:grid;grid-template-columns:minmax(0,34fr) minmax(0,66fr)}
+.dibujo{background:#0a5f53;height:100vh;position:sticky;top:0;padding:.75rem}
+.dibujo a{display:block;height:100%}
+.dibujo img{display:block;width:100%;height:100%;object-fit:contain;object-position:top}
+main{max-width:48rem;padding:clamp(1.5rem,5vw,4rem)}
+h1,h2{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:600;line-height:1.1;margin:0}
+h1{font-size:clamp(1.75rem,3vw,2.5rem)}
+h2{font-size:1.75rem;margin-top:2.25rem;margin-bottom:.5rem}
+p{margin:0 0 .75rem}
+.cargo{font-size:1.125rem;font-weight:600;color:#0a5f53;margin:.5rem 0 0;line-height:1.35}
+header{display:flex;align-items:center;gap:1.5rem;margin-bottom:1rem}
+.foto{flex:none;width:clamp(5.5rem,9vw,7.5rem);height:auto;border-radius:50%}
+.charla{display:block;width:100%;height:auto;margin-top:1.25rem}
+ul{margin:0;padding-left:1.2rem}
+li{margin-bottom:.4rem}
+.enlaces{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:0 1.25rem;margin-bottom:1rem}
+.enlaces li{margin:0}
+.enlaces a{display:inline-block;padding:.4rem 0}
+.publicaciones{list-style:none;padding:0}
+.publicaciones li{margin-bottom:.9rem;line-height:1.45;font-size:1.0625rem}
+a{color:#0a5f53;text-underline-offset:.2em;overflow-wrap:anywhere}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:3px solid #0a5f53;outline-offset:3px}
+
+/* En el móvil, primero el texto y la lámina al final */
+@media(max-width:40rem){
+  body{display:flex;flex-direction:column}
+  main{order:1;padding:1.5rem 1.25rem 2rem}
+  .dibujo{order:2;position:static;height:auto;padding:.5rem}
+  .dibujo a,.dibujo img{height:auto}
+}
