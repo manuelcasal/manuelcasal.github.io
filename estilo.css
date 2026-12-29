@@ -34,3 +34,6 @@ a:focus-visible{outline:3px solid #0a5f53;outline-offset:3px}
   .dibujo{order:2;position:static;height:auto;padding:.5rem}
   .dibujo a,.dibujo img{height:auto}
 }
+
+/* Lámina lateral desactivada: borra la línea siguiente para recuperarla */
+.dibujo{display:none} body{display:block} main{margin:0 auto}
